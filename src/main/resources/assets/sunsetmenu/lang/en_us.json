@@ -1,0 +1,16 @@
+{
+ "sunsetmenu.hello": "Hello, %s",
+ "sunsetmenu.today": "Welcome back",
+ "sunsetmenu.single": "Singleplayer",
+ "sunsetmenu.sub": "Pick a world to continue",
+ "sunsetmenu.multi": "Multiplayer",
+ "sunsetmenu.options": "Options",
+ "sunsetmenu.language": "Language",
+ "sunsetmenu.quit": "Quit",
+ "sunsetmenu.create": "New world",
+ "sunsetmenu.manage": "Manage worlds",
+ "sunsetmenu.back": "Back",
+ "sunsetmenu.classic": "Classic menu",
+ "sunsetmenu.loading": "Loading worlds…",
+ "sunsetmenu.error": "Could not read worlds. Open \"Manage worlds\"."
+}

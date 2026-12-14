@@ -1,0 +1,2 @@
+{"schemaVersion":1,"id":"sunsetmenu","version":"1.4.0","name":"Sunset Menu","description":"Smooth animated sunset menus.","license":"MIT","environment":"client","mixins":["sunsetmenu.mixins.json"],
+"depends":{"fabricloader":">=0.18.0","minecraft":"1.21.11","java":">=21","fabric-api":"*"}}

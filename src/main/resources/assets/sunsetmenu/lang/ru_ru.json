@@ -1,0 +1,16 @@
+{
+ "sunsetmenu.hello": "Здравствуйте, %s",
+ "sunsetmenu.today": "Добро пожаловать",
+ "sunsetmenu.single": "Одиночная игра",
+ "sunsetmenu.sub": "Выберите мир, чтобы продолжить",
+ "sunsetmenu.multi": "Сетевая игра",
+ "sunsetmenu.options": "Настройки",
+ "sunsetmenu.language": "Язык",
+ "sunsetmenu.quit": "Выход",
+ "sunsetmenu.create": "Создать мир",
+ "sunsetmenu.manage": "Все миры",
+ "sunsetmenu.back": "Назад",
+ "sunsetmenu.classic": "Классическое меню",
+ "sunsetmenu.loading": "Загрузка миров…",
+ "sunsetmenu.error": "Не удалось прочитать миры. Откройте «Все миры»."
+}
